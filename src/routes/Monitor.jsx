@@ -15,7 +15,9 @@ const isInIframe = window !== window.parent
 
 const allowedOrigins = [
   "http://localhost:5175",
-  "https://panel.grupobiznes.pe"
+  "https://panel.grupobiznes.pe",
+  "https://views4frames.vercel.app"
+
 ]
 
 let isValidParent = false
