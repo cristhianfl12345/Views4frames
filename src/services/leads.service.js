@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API = "http://192.168.9.115:3001/api"
+const API = "https://192.168.9.115:3002/api"
 
 // 🔹 helper para evitar repetir lógica
 const getAuthConfig = () => {
