@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API = "/api"
+const API = "https://throng-munchkin-october.ngrok-free.dev/api"
 
 // 🔹 helper para evitar repetir lógica
 const getAuthConfig = () => {
@@ -71,7 +71,7 @@ export const getSubcampanias = async (idCamp) => {
 }
 
 
-// ✅ GET VISTAS POR CAMPAÑA
+// GET VISTAS POR CAMPAÑA
 export const getVistasCampana = async (idCamp) => {
 
   const { headers, paramsExtra } = getAuthConfig()

@@ -1,12 +1,6 @@
 {
   "routes": [
     { "handle": "filesystem" },
-
-    {
-      "src": "/api/(.*)",
-      "dest": "http://192.168.9.115:3001/api/$1"
-    },
-
     {
       "src": "/.*",
       "dest": "/index.html"
