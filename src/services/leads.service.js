@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API = "https://throng-munchkin-october.ngrok-free.dev/api"
+const API = "https://192.168.9.115:3001/api"
 
 // 🔹 helper para evitar repetir lógica
 const getAuthConfig = () => {
